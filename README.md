@@ -97,4 +97,3 @@ Built with ❤️ by Nethal Fernando
 - [Expo](https://expo.dev/) for the amazing development platform
 - [Clerk](https://clerk.com/) for authentication services
 - [Neon](https://neon.tech/) for serverless PostgreSQL
-- [Upstash](https://upstash.com/) for Redis services
